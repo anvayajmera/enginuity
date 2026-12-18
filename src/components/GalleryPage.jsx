@@ -6,7 +6,7 @@ const GalleryPage = () => (
   <>
     <SEO
       title="Enginuity: Gallery"
-      description="Enginuity gallery featuring custom engineering kits, CAD and PCB learning, UN engagement, and global school partnership highlights."
+      description="Photos and videos from our engineering projects, UN events and partner schools."
       path="/gallery"
       keywords={['enginuity gallery', 'engineering kits', 'pcb education', 'cad curriculum', 'un youth advocacy']}
     />

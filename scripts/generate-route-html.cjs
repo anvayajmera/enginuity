@@ -8,39 +8,39 @@ const navigation = [
   {
     path: '/',
     label: 'Home',
-    summary: 'Learn about Enginuity STEM and its hands-on engineering education mission.',
+    summary: 'About Enginuity and our engineering program.',
   },
   {
     path: '/impact',
     label: 'Impact',
-    summary: 'See how custom kits, CAD, and PCB learning reach students worldwide.',
+    summary: 'Learn about our engineering kits and lessons.',
   },
   {
     path: '/united-nations',
     label: 'United Nations',
-    summary: 'Explore Enginuity’s youth-led engineering advocacy and UN engagement.',
+    summary: 'Read about our work at the UN.',
   },
   {
     path: '/gallery',
     label: 'Gallery',
-    summary: 'View engineering kits, learning sessions, and partnership highlights.',
+    summary: 'Photos from our projects and partner schools.',
   },
   {
     path: '/siblings-keeper',
     label: 'Siblings Keeper',
-    summary: 'Learn about the Siblings Keeper partnership and community impact.',
+    summary: 'Learn about Siblings Keeper in Zambia.',
   },
   {
     path: '/contact',
     label: 'Contact',
-    summary: 'Get in touch about partnerships, school deployments, and youth leadership.',
+    summary: 'Contact us about starting a chapter or working with our program.',
   },
 ];
 
 const home = {
   path: '/',
   heading: 'Enginuity STEM Program',
-  description: 'Enginuity is a global engineering-focused STEM program under Siblings Keeper, delivering custom PCB/CAD kits, hands-on learning, and UN-connected youth impact.',
+  description: 'Enginuity is an engineering education program under Siblings Keeper, which has special consultative status with the UN Economic and Social Council (ECOSOC). We make and ship our own engineering kits, teach CAD and circuitry, and work with schools and UN member states to reach more students.',
 };
 
 const routes = [
@@ -48,7 +48,7 @@ const routes = [
     path: '/impact',
     file: 'impact.html',
     title: 'Enginuity: Impact',
-    description: 'Enginuity impact: custom engineering kits, CAD and PCB education, global school partnerships, and youth-led engagement with UN and policy stakeholders.',
+    description: 'We make engineering kits, teach CAD and circuitry, and work with schools around the world.',
     keywords: ['enginuity', 'impact', 'engineering kits', 'pcb education', 'cad curriculum'],
     heading: 'Local & Global Impact',
   },
@@ -56,7 +56,7 @@ const routes = [
     path: '/united-nations',
     file: 'united-nations.html',
     title: 'Enginuity: United Nations',
-    description: 'Enginuity at the United Nations: youth-led engineering advocacy, member-state engagement, and policy collaboration to close the global digital divide.',
+    description: 'Our team works with the United Nations and member states on access to engineering education and technology.',
     keywords: ['enginuity', 'united nations', 'member states', 'engineering education', 'youth advocacy'],
     heading: 'United Nations Initiative',
   },
@@ -64,15 +64,15 @@ const routes = [
     path: '/gallery',
     file: 'gallery.html',
     title: 'Enginuity: Gallery',
-    description: 'Live Enginuity gallery featuring custom engineering kits, CAD and PCB learning, UN engagement, and global school partnership updates.',
+    description: 'Photos and videos from our engineering projects, UN events and partner schools.',
     keywords: ['enginuity gallery', 'engineering kits', 'pcb education', 'cad curriculum'],
-    heading: 'Enginuity in Action',
+    heading: 'Gallery',
   },
   {
     path: '/siblings-keeper',
     file: 'siblings-keeper.html',
     title: 'Enginuity: Siblings Keeper',
-    description: 'Learn about Siblings Keeper Zambia: education access, feeding programs, and community empowerment across underserved communities.',
+    description: 'Siblings Keeper Zambia runs Dominion School and community programs, including feeding programs for children.',
     keywords: ['siblings keeper', 'zambia education', 'dominion school', 'community development'],
     heading: 'Siblings Keeper',
   },
@@ -80,9 +80,9 @@ const routes = [
     path: '/contact',
     file: 'contact.html',
     title: 'Enginuity: Contact',
-    description: 'Contact Enginuity STEM for engineering program partnerships, school deployments, and youth leadership opportunities.',
+    description: 'Contact Enginuity to start a chapter, work with us or help send engineering kits to schools.',
     keywords: ['contact', 'enginuity', 'support'],
-    heading: "Let's Do Something Amazing Together",
+    heading: 'Contact',
   },
 ];
 
@@ -105,6 +105,7 @@ function renderStaticSiteContent(page) {
     return `<a href="${item.path}"${current}>${encodeHtml(item.label)}</a>`;
   }).join('\n          ');
 
+  const isHome = page.path === '/';
   const relatedPages = navigation
     .filter((item) => item.path !== page.path)
     .map((item) => `
@@ -117,7 +118,7 @@ function renderStaticSiteContent(page) {
     .join('');
 
   return `
-      <div class="static-site-content">
+      <div class="static-site-content${isHome ? ' static-site-content--home' : ''}">
         <header class="static-site-content__header">
           <a class="static-site-content__brand" href="/">Enginuity STEM</a>
           <nav class="static-site-content__nav" aria-label="Primary navigation">
@@ -125,18 +126,18 @@ function renderStaticSiteContent(page) {
           </nav>
         </header>
         <main class="static-site-content__main">
-          <p class="static-site-content__eyebrow">Global engineering education</p>
           <h1>${encodeHtml(page.heading)}</h1>
           <p class="static-site-content__intro">${encodeHtml(page.description)}</p>
+          ${isHome ? '<a class="static-site-content__action" href="/impact">Our Impact</a>' : `
           <section class="static-site-content__section" aria-labelledby="explore-enginuity">
             <h2 id="explore-enginuity">Explore Enginuity STEM</h2>
             <ul class="static-site-content__cards">${relatedPages}
             </ul>
-          </section>
+          </section>`}
         </main>
-        <footer class="static-site-content__footer">
-          <p>Enginuity STEM creates hands-on engineering learning with global impact. <a href="/contact">Contact Enginuity</a>.</p>
-        </footer>
+        ${isHome ? '' : `<footer class="static-site-content__footer">
+          <p><a href="/contact">Contact Enginuity</a>.</p>
+        </footer>`}
       </div>`;
 }
 

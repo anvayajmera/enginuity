@@ -18,15 +18,15 @@ import siblingsCommunityImg from '../../images/siblingskeeper/community-1.jpeg';
 import apexSpaceImg from '../../images/apexspace.jpg';
 
 const GALLERY_HIGHLIGHTS = [
-  { id: 'highlight-kits', caption: 'Custom engineering modules prepared for hands-on classroom learning.', media_type: 'IMAGE', media_url: suppliesImg, permalink: '/impact', is_local: true },
-  { id: 'highlight-bluetooth', caption: 'Students explore circuitry through complete Bluetooth kit assemblies.', media_type: 'IMAGE', media_url: bluetoothKitImg, permalink: '/impact', is_local: true },
-  { id: 'highlight-module', caption: 'Build-first engineering turns designs into complete products.', media_type: 'IMAGE', media_url: kitsImg, permalink: '/impact', is_local: true },
-  { id: 'highlight-zambia', caption: 'Engineering access reaches partner classrooms in Zambia and beyond.', media_type: 'IMAGE', media_url: zambiaSuccessImg, permalink: '/impact', is_local: true },
-  { id: 'highlight-un-speech', caption: 'Youth-led engineering advocacy at United Nations forums.', media_type: 'IMAGE', media_url: anvaySpeakingImg, permalink: '/united-nations', is_local: true },
-  { id: 'highlight-hlpf', caption: 'Enginuity representatives connect youth ideas with global action.', media_type: 'IMAGE', media_url: hlpfImg, permalink: '/united-nations', is_local: true },
-  { id: 'highlight-classroom', caption: 'Students learn through daily classroom support at Dominion School.', media_type: 'IMAGE', media_url: siblingsClassroomImg, permalink: '/siblings-keeper', is_local: true },
-  { id: 'highlight-community', caption: 'Siblings Keeper programs support children, families, and communities.', media_type: 'IMAGE', media_url: siblingsCommunityImg, permalink: '/siblings-keeper', is_local: true },
-  { id: 'highlight-apex', caption: 'Student engineering projects connect design, testing, and deployment.', media_type: 'IMAGE', media_url: apexSpaceImg, permalink: '/impact', is_local: true },
+  { id: 'highlight-kits', caption: 'Engineering kits ready to send to schools.', media_type: 'IMAGE', media_url: suppliesImg, permalink: '/impact', is_local: true },
+  { id: 'highlight-bluetooth', caption: 'Our Bluetooth circuit kits.', media_type: 'IMAGE', media_url: bluetoothKitImg, permalink: '/impact', is_local: true },
+  { id: 'highlight-module', caption: 'One of our batches of engineering kits.', media_type: 'IMAGE', media_url: kitsImg, permalink: '/impact', is_local: true },
+  { id: 'highlight-zambia', caption: 'Students at one of our partner schools in Zambia.', media_type: 'IMAGE', media_url: zambiaSuccessImg, permalink: '/impact', is_local: true },
+  { id: 'highlight-un-speech', caption: 'Anvay speaking at the United Nations.', media_type: 'IMAGE', media_url: anvaySpeakingImg, permalink: '/united-nations', is_local: true },
+  { id: 'highlight-hlpf', caption: 'Enginuity at a UN event.', media_type: 'IMAGE', media_url: hlpfImg, permalink: '/united-nations', is_local: true },
+  { id: 'highlight-classroom', caption: 'Students at Dominion School.', media_type: 'IMAGE', media_url: siblingsClassroomImg, permalink: '/siblings-keeper', is_local: true },
+  { id: 'highlight-community', caption: 'A Siblings Keeper community program.', media_type: 'IMAGE', media_url: siblingsCommunityImg, permalink: '/siblings-keeper', is_local: true },
+  { id: 'highlight-apex', caption: 'A student engineering project.', media_type: 'IMAGE', media_url: apexSpaceImg, permalink: '/impact', is_local: true },
 ];
 
 const SYNTHETIC_DATE_STEP_DAYS = 21;
@@ -209,10 +209,9 @@ const InstagramFeed = () => {
     <section id="gallery" className="gallery-section section">
       <div className="container">
         <div className="section-header">
-          <div className="section-badge">Gallery</div>
-          <h1 className="section-title">Enginuity in Action</h1>
+          <h1 className="section-title">Gallery</h1>
           <p className="section-description">
-            Explore highlights from kit builds, CAD and PCB modules, UN participation, and global partner deployments.
+            Photos and videos from our engineering projects, UN events and partner schools.
           </p>
         </div>
 
@@ -228,8 +227,8 @@ const InstagramFeed = () => {
               {error
                 ? error
                 : (isConfigured
-                  ? 'No gallery posts were returned right now.'
-                  : 'Gallery images are not available for this request right now.')}
+                  ? 'No gallery posts are available.'
+                  : 'Gallery images are unavailable.')}
             </p>
           </div>
         )}
@@ -278,7 +277,7 @@ const InstagramFeed = () => {
                             <span className="gallery-date">{displayDateMap.get(post.id) || formatDate(post.timestamp)}</span>
                           )}
                         </div>
-                        <p>{truncate(post.caption, 145) || 'View this Enginuity gallery highlight.'}</p>
+                        <p>{truncate(post.caption, 145) || 'View photo'}</p>
                       </div>
                     </a>
                   </article>
@@ -293,7 +292,7 @@ const InstagramFeed = () => {
                   {isLoadingMore ? 'Loading older posts...' : 'Load older posts'}
                 </button>
               )}
-              {!hasNextPage && <p className="gallery-end">Reached the beginning of the gallery.</p>}
+              {!hasNextPage && <p className="gallery-end">No more posts.</p>}
             </div>
           </>
         )}

@@ -100,7 +100,7 @@ const Club = () => {
           </style>
           <SEO
               title="Enginuity: Impact"
-            description="Enginuity impact: custom engineering kits, CAD and PCB education, global school partnerships, and youth-led engagement with UN and policy stakeholders."
+            description="We make engineering kits, teach CAD and circuitry, and work with schools around the world."
             path="/impact"
           />
 
@@ -130,10 +130,6 @@ const Club = () => {
         <div className="container">
           <div className="hero-inner">
             <div className="hero-content">
-              <div className="hero-badge">
-                <span className="badge-sparkle"></span>
-                Engineering in Action
-              </div>
               <h1 className="hero-title title-centered">
                 <span className="hero-title-line">Local & Global</span>
                 <span className="hero-title-line impact-word gradient-text">
@@ -153,10 +149,10 @@ const Club = () => {
                 </span>
               </h1>
               <p className="hero-lead">
-                We build and ship custom engineering modules, train students in CAD and circuitry, and partner with schools and policymakers to expand hands-on STEM access worldwide!
+                We make our own engineering kits and teach students how to use CAD and build circuits. We work with schools and policymakers to make these resources available to more students.
               </p>
               <div className="hero-actions">
-                <a href="#build" className="btn primary">Get Started</a>
+                <a href="#build" className="btn primary">Our kits</a>
                 <a href="/contact" className="btn ghost">Contact Us</a>
               </div>
               {/* selector removed from hero — navigation dropdown now in navbar */}
@@ -175,10 +171,9 @@ const Club = () => {
   <section id="build" className="club-research-section">
         <div className="container">
           <div className="section-header">
-            <div className="section-bubble">Program Model</div>
             <h2 className="section-title">Enginuity STEM Program</h2>
 
-            <p className="section-description">How we design engineering curriculum, deploy kits, and activate student-led chapters with measurable impact.</p>
+            <p className="section-description">We develop engineering lessons, send kits to schools and help students start their own chapters.</p>
           </div>
 
           <div className="un-gallery-box impact-media-gallery">
@@ -200,16 +195,16 @@ const Club = () => {
               </div>
               <div className="gallery-copy">
                 <div className="gallery-copy-inner">
-                  <h3 className="gallery-title">Built, Packed, and Shipped</h3>
-                  <p className="gallery-lead">Every module is assembled for classroom use, checked completely, and shipped so students can start utilizing our resources immediately.</p>
+                  <h3 className="gallery-title">How we make our kits</h3>
+                  <p className="gallery-lead">We assemble and test our kits before sending them to schools so they are ready for students to use.</p>
                   <ul className="gallery-points" aria-hidden>
-                    <li><strong>Design to Device: </strong>Students move from CAD and circuit plans to physical parts and working assemblies.</li>
-                    <li><strong>Hands-On Skills: </strong>Our modules cover wiring, PCB fundamentals, component testing, and troubleshooting.</li>
-                    <li><strong>Global Delivery: </strong>Each shipment is organized for partner classrooms, including schools in Zambia and beyond.</li>
+                    <li>Students use CAD and circuit diagrams to design and build their own projects.</li>
+                    <li>Our kits cover wiring, basic PCB design, component testing and troubleshooting.</li>
+                    <li>We send kits to partner schools in Zambia and other countries.</li>
                   </ul>
 
                   <div className="gallery-cta">
-                    <a href="/contact" className="btn btn-purple-outline small">Partner With Us</a>
+                    <a href="/contact" className="btn btn-purple-outline small">Contact us</a>
                   </div>
                 </div>
               </div>

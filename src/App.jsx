@@ -2,8 +2,6 @@ import { useEffect } from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import About from './components/About';
-import Stats from './components/Stats';
 import Club from './components/Club';
 import Contact from './components/Contact';
 import SEO from './components/SEO';
@@ -19,13 +17,11 @@ const Home = () => (
   <>
     <SEO
       title="Enginuity: Engineering for All"
-      description="Enginuity is a global engineering-focused STEM program under Siblings Keeper with United Nations ECOSOC Special Consultative Status."
+      description="Enginuity makes engineering kits and teaches CAD and circuitry through its program under Siblings Keeper."
       path="/"
       keywords={["enginuity", "engineering education", "pcb", "cad", "un youth", "siblings keeper", "stem kits"]}
     />
     <Hero />
-    <About />
-    <Stats />
   </>
 );
 
@@ -94,7 +90,7 @@ function App() {
               <>
                 <SEO
                   title="Enginuity: Contact"
-                  description="Contact Enginuity STEM for engineering program partnerships, school deployments, and youth leadership opportunities."
+                  description="Contact Enginuity to start a chapter, work with us or help send engineering kits to schools."
                   path="/contact"
                   keywords={['contact', 'enginuity', 'support']}
                 />

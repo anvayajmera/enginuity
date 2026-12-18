@@ -20,20 +20,20 @@ const impactStats = [
 
 const pillars = [
   {
-    title: 'Education for All',
-    text: 'Dominion School delivers free and subsidized education for vulnerable children, with literacy, numeracy, and life skills.',
+    title: 'Education',
+    text: 'Dominion School provides free or subsidized education for vulnerable children, including reading, math and life skills.',
   },
   {
-    title: 'Community Empowerment',
-    text: 'Families are supported through mentorship, practical development initiatives, and sustained local engagement.',
+    title: 'Community programs',
+    text: 'Siblings Keeper provides mentorship and ongoing support to local families.',
   },
   {
-    title: 'Compassion in Action',
-    text: 'Programs are built around dignity, consistency, and direct support for children who need stable opportunities.',
+    title: 'Support for children',
+    text: 'Their programs provide regular, direct support to children who need it.',
   },
   {
-    title: 'Sustainable Futures',
-    text: 'Beyond academics, initiatives include workforce skills, health awareness, and long-term community resilience.',
+    title: 'Skills and health',
+    text: 'The organization also offers programs on job skills and health awareness.',
   },
 ];
 
@@ -41,7 +41,7 @@ const SiblingsKeeperPage = () => (
   <>
     <SEO
       title="Enginuity: Siblings Keeper"
-      description="Learn about Siblings Keeper Zambia: education access, feeding programs, and community empowerment across underserved communities."
+      description="Siblings Keeper Zambia runs Dominion School and community programs, including feeding programs for children."
       path="/siblings-keeper"
       keywords={['siblings keeper', 'zambia education', 'dominion school', 'community development', 'enginuity partner']}
     />
@@ -58,11 +58,10 @@ const SiblingsKeeperPage = () => (
           <div className="siblings-hero-copy">
             <h1>Siblings Keeper</h1>
             <p>
-              Siblings Keeper Zambia helps children and families access education, nutrition, and long-term support.
-              Through Dominion School and community programs, they turn daily care into opportunity for all families. Enginuity STEM works directly under them.
+              Siblings Keeper Zambia runs Dominion School and community programs that provide education, meals and other support to children and their families. Enginuity STEM operates under Siblings Keeper.
             </p>
             <a href="https://siblingskeeper-zm.com/" target="_blank" rel="noopener noreferrer" className="siblings-cta">
-              Visit Official Site
+              Visit their website
             </a>
           </div>
 
@@ -75,9 +74,9 @@ const SiblingsKeeperPage = () => (
       <section className="siblings-gallery">
         <div className="container">
           <div className="siblings-section-head">
-            <h2>Photo Highlights</h2>
+            <h2>Photos</h2>
             <p>
-              Visual highlights from Siblings Keeper Zambia&apos;s school and community programming.
+              Photos from Dominion School and Siblings Keeper&apos;s community programs in Zambia.
             </p>
           </div>
           <div className="siblings-mosaic">
@@ -100,10 +99,7 @@ const SiblingsKeeperPage = () => (
       <section className="siblings-impact">
         <div className="container">
           <div className="siblings-section-head">
-            <h2>Impact at a Glance</h2>
-            <p>
-              Their work spans education access, feeding support, and practical community services that families can rely on.
-            </p>
+            <h2>Siblings Keeper in numbers</h2>
           </div>
           <div className="siblings-stats-grid">
             {impactStats.map((stat) => (
@@ -119,10 +115,7 @@ const SiblingsKeeperPage = () => (
       <section className="siblings-pillars">
         <div className="container">
           <div className="siblings-section-head">
-            <h2>Core Pillars</h2>
-            <p>
-              The mission is simple: support children well, strengthen families, and build steady long-term outcomes.
-            </p>
+            <h2>What they do</h2>
           </div>
           <div className="siblings-pillars-grid">
             {pillars.map((pillar) => (

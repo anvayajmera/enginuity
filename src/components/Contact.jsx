@@ -52,11 +52,9 @@ const Contact = () => {
           ref={headerRef}
           className={`section-header fade-in reveal-left swoop ${headerVisible ? 'visible' : ''}`}
         >
-          <div className="section-badge">Get In Touch</div>
-          <h1 className="section-title">Let's Do Something Amazing Together</h1>
+          <h1 className="section-title">Contact</h1>
           <p className="section-description">
-            Want to launch a chapter, partner with our engineering program, or support kit deployment in underserved communities?
-            Send us a message and we will connect with next steps.
+            If you want to start a chapter, work with us or help send kits to schools, you can reach us using the form below.
           </p>
         </div>
 
@@ -97,7 +95,7 @@ const Contact = () => {
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
                     <polyline points="20,6 9,17 4,12"/>
                   </svg>
-                  Message sent successfully! We'll get back to you soon.
+                  Thanks for reaching out. We&apos;ll get back to you soon.
                 </div>
               )}
 

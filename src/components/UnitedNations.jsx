@@ -13,7 +13,7 @@ const UnitedNations = () => (
   <div className="club-page un-initiative-page">
     <SEO
       title="Enginuity: United Nations"
-      description="Enginuity at the United Nations: youth-led engineering advocacy, member-state engagement, and policy collaboration to close the global digital divide."
+      description="Our team works with the United Nations and member states on access to engineering education and technology."
       path="/united-nations"
       keywords={["enginuity", "united nations", "member states", "engineering education", "digital divide", "youth advocacy"]}
     />
@@ -43,20 +43,16 @@ const UnitedNations = () => (
       <div className="container">
         <div className="hero-inner">
           <div className="hero-content">
-            <div className="hero-badge">
-              <span className="badge-sparkle"></span>
-              Global Advocacy
-            </div>
             <h1 className="hero-title title-centered">
               <span className="hero-title-line">United Nations</span>
               <span className="hero-title-line impact-word gradient-text">Initiative</span>
             </h1>
             <p className="hero-lead">
-              We work alongside UN stakeholders, NGOs, and member-state representatives to push for engineering access, youth leadership, and digital equity worldwide.
+              We work with UN representatives, NGOs and member states on access to engineering education and technology, and on getting more young people involved.
             </p>
             <div className="hero-actions">
-              <a href="#un" className="btn primary">View Initiative</a>
-              <a href="/contact" className="btn ghost">Partner With Us</a>
+              <a href="#un" className="btn primary">Our UN work</a>
+              <a href="/contact" className="btn ghost">Contact us</a>
             </div>
           </div>
 
@@ -73,9 +69,8 @@ const UnitedNations = () => (
     <section id="un" className="club-un-section in-view active">
       <div className="container">
         <div className="section-header">
-          <div className="section-bubble">Policy Work</div>
           <h2 className="section-title">United Nations Initiative</h2>
-          <p className="section-description">From ECOSOC to HLPF to CSocD to STI, delegates in our team speak, connect, and build partnerships that move youth ideas into actionable plans.</p>
+          <p className="section-description">Members of our team have spoken and met with other delegates at UN events, including ECOSOC, HLPF, CSocD and STI.</p>
         </div>
 
         <div className="un-details">
@@ -102,17 +97,17 @@ const UnitedNations = () => (
               </div>
               <div className="gallery-copy">
                 <div className="gallery-copy-inner">
-                  <h3 className="gallery-title">Youth Engineering at UN Scale</h3>
-                  <p className="gallery-lead">Enginuity representatives were invited to major UN forums in New York, where we pushed practical conversations on engineering access, bridging the digital divide, and youth leadership in policy.<br />Highlights from 2025 at a glance:</p>
+                  <h3 className="gallery-title">Our work at the UN</h3>
+                  <p className="gallery-lead">Our team was invited to UN forums in New York to discuss engineering education, unequal access to technology and youth involvement in policymaking.<br />In 2025:</p>
 
                   <ul className="gallery-points" aria-hidden>
-                    <li><strong>Participated alongside the UN MGCY in a global assembly of 6,000+ stakeholders.</strong></li>
-                    <li><strong>Delivered youth-led interventions on governing technology.</strong></li>
+                    <li>We took part in a global assembly with the UN MGCY and over 6,000 participants.</li>
+                    <li>Our youth delegates spoke about technology governance.</li>
                   </ul>
 
                   <div className="gallery-cta">
-                    <a href="/contact" className="btn btn-purple-outline small">Partner With Us</a>
-                    <a href="/impact" className="btn btn-purple-outline small">View Program Impact</a>
+                    <a href="/contact" className="btn btn-purple-outline small">Contact us</a>
+                    <a href="/impact" className="btn btn-purple-outline small">Our impact</a>
                   </div>
                 </div>
               </div>
@@ -131,7 +126,7 @@ const UnitedNations = () => (
                 </svg>
               </div>
               <h3>SDG 4: Quality Education</h3>
-              <p>We build classroom-ready engineering modules covering CAD, circuitry, and hands-on assembly so students learn by building complete products.</p>
+              <p>Our engineering kits let students practice CAD, circuitry and assembly while building their own projects.</p>
             </div>
 
             <div className="sdg-card glass" aria-hidden>
@@ -142,7 +137,7 @@ const UnitedNations = () => (
                 </svg>
               </div>
               <h3>SDG 10: Reduced Inequalities</h3>
-              <p>Through Siblings Keeper partnerships, we deliver devices and engineering kits to underserved schools to reduce technology inequality where it&apos;s most important.</p>
+              <p>We work with Siblings Keeper to deliver devices and engineering kits to schools with limited access to technology.</p>
             </div>
 
             <div className="sdg-card glass" aria-hidden>
@@ -153,7 +148,7 @@ const UnitedNations = () => (
                 </svg>
               </div>
               <h3>SDG 17: Partnerships</h3>
-              <p>We collaborate with member-state offices, schools, NGOs, and UN youth structures to scale durable engineering education opportunities across all regions.</p>
+              <p>We work with member-state offices, schools, NGOs and UN youth groups to bring engineering education to more schools.</p>
             </div>
           </div>
         </div>
