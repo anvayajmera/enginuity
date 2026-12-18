@@ -43,6 +43,7 @@ const UnitedNations = () => (
       <div className="container">
         <div className="hero-inner">
           <div className="hero-content">
+            <div className="site-badge">Youth advocacy</div>
             <h1 className="hero-title title-centered">
               <span className="hero-title-line">United Nations</span>
               <span className="hero-title-line impact-word gradient-text">Initiative</span>
@@ -69,6 +70,7 @@ const UnitedNations = () => (
     <section id="un" className="club-un-section in-view active">
       <div className="container">
         <div className="section-header">
+          <div className="site-badge">UN forums</div>
           <h2 className="section-title">United Nations Initiative</h2>
           <p className="section-description">Members of our team have spoken and met with other delegates at UN events, including ECOSOC, HLPF, CSocD and STI.</p>
         </div>

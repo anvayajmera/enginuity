@@ -209,6 +209,7 @@ const InstagramFeed = () => {
     <section id="gallery" className="gallery-section section">
       <div className="container">
         <div className="section-header">
+          <div className="site-badge">Photos &amp; videos</div>
           <h1 className="section-title">Gallery</h1>
           <p className="section-description">
             Photos and videos from our engineering projects, UN events and partner schools.

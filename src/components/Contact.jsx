@@ -52,6 +52,7 @@ const Contact = () => {
           ref={headerRef}
           className={`section-header fade-in reveal-left swoop ${headerVisible ? 'visible' : ''}`}
         >
+          <div className="site-badge">Get in touch</div>
           <h1 className="section-title">Contact</h1>
           <p className="section-description">
             If you want to start a chapter, work with us or help send kits to schools, you can reach us using the form below.

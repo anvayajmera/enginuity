@@ -5,7 +5,7 @@
   align-items: center;
   justify-content: center;
   padding: 8rem 1.5rem 4rem;
-  background: var(--white);
+  background: #f5f8ff;
   text-align: center;
 }
 
@@ -24,6 +24,10 @@
   text-wrap: balance;
 }
 
+.home-hero h1 span {
+  color: var(--brand-blue);
+}
+
 .home-hero p {
   max-width: 680px;
   margin: 0 auto 2rem;
@@ -36,14 +40,14 @@
   display: inline-block;
   padding: 0.7rem 1.4rem;
   border-radius: 6px;
-  background: var(--primary);
+  background: var(--brand-blue);
   color: var(--white);
   font-weight: 600;
   text-decoration: none;
 }
 
 .home-hero-link:hover {
-  background: var(--gray-800);
+  background: #17479f;
 }
 
 .home-hero-link:focus-visible {

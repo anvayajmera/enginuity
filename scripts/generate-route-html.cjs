@@ -40,6 +40,7 @@ const navigation = [
 const home = {
   path: '/',
   heading: 'Enginuity STEM Program',
+  badge: 'Engineering for all',
   description: 'Enginuity is an engineering education program under Siblings Keeper, which has special consultative status with the UN Economic and Social Council (ECOSOC). We make and ship our own engineering kits, teach CAD and circuitry, and work with schools and UN member states to reach more students.',
 };
 
@@ -51,6 +52,7 @@ const routes = [
     description: 'We make engineering kits, teach CAD and circuitry, and work with schools around the world.',
     keywords: ['enginuity', 'impact', 'engineering kits', 'pcb education', 'cad curriculum'],
     heading: 'Local & Global Impact',
+    badge: 'Our work',
   },
   {
     path: '/united-nations',
@@ -59,6 +61,7 @@ const routes = [
     description: 'Our team works with the United Nations and member states on access to engineering education and technology.',
     keywords: ['enginuity', 'united nations', 'member states', 'engineering education', 'youth advocacy'],
     heading: 'United Nations Initiative',
+    badge: 'Youth advocacy',
   },
   {
     path: '/gallery',
@@ -67,6 +70,7 @@ const routes = [
     description: 'Photos and videos from our engineering projects, UN events and partner schools.',
     keywords: ['enginuity gallery', 'engineering kits', 'pcb education', 'cad curriculum'],
     heading: 'Gallery',
+    badge: 'Photos & videos',
   },
   {
     path: '/siblings-keeper',
@@ -83,6 +87,7 @@ const routes = [
     description: 'Contact Enginuity to start a chapter, work with us or help send engineering kits to schools.',
     keywords: ['contact', 'enginuity', 'support'],
     heading: 'Contact',
+    badge: 'Get in touch',
   },
 ];
 
@@ -126,7 +131,8 @@ function renderStaticSiteContent(page) {
           </nav>
         </header>
         <main class="static-site-content__main">
-          <h1>${encodeHtml(page.heading)}</h1>
+          ${page.badge ? `<div class="static-site-content__badge">${encodeHtml(page.badge)}</div>` : ''}
+          <h1>${isHome ? '<span>Enginuity</span> STEM Program' : encodeHtml(page.heading)}</h1>
           <p class="static-site-content__intro">${encodeHtml(page.description)}</p>
           ${isHome ? '<a class="static-site-content__action" href="/impact">Our Impact</a>' : `
           <section class="static-site-content__section" aria-labelledby="explore-enginuity">

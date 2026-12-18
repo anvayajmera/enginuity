@@ -130,6 +130,7 @@ const Club = () => {
         <div className="container">
           <div className="hero-inner">
             <div className="hero-content">
+              <div className="site-badge">Our work</div>
               <h1 className="hero-title title-centered">
                 <span className="hero-title-line">Local & Global</span>
                 <span className="hero-title-line impact-word gradient-text">
@@ -171,6 +172,7 @@ const Club = () => {
   <section id="build" className="club-research-section">
         <div className="container">
           <div className="section-header">
+            <div className="site-badge">Engineering kits</div>
             <h2 className="section-title">Enginuity STEM Program</h2>
 
             <p className="section-description">We develop engineering lessons, send kits to schools and help students start their own chapters.</p>
